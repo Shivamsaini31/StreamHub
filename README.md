@@ -6,4 +6,8 @@ npm i mongoose bcryptjs
 Install types for bycryptjs
 npm i @types/bcryptjs
 
-setup models
+Add models
+
+create types.d.ts
+
+create lib/db.ts , 
