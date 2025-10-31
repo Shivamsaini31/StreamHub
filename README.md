@@ -40,3 +40,28 @@ create app\api\auth\register\route.ts for defining api routes to handle registra
 Provide a utility in lib\auth.ts to provide options for authentication
 
 create "api\auth\[...nextauth]\route.ts". This contains the dynamic route handler for NextAuth.js which will also contain all of your global NextAuth.js configurations.
+
+Add imagekit config in .env(hidden).
+
+Install Next.js SDK
+npm install @imagekit/next
+
+Head over to Imagekit documentation for Next.js->Uploading files
+
+Upload Flow Overview(Image-kit):
+Here’s how the upload process using the SDK works:
+
+1. Client Request for Auth Parameters
+The client component calls an API route to fetch the authentication parameters.
+You can implement your own application logic within this route to authenticate the user.
+After that, use getUploadAuthParams to generate the upload credentials.
+
+2. File Upload
+Once the client has the auth parameters, it can call the .upload function with the necessary data.
+
+Generating Authentication Parameters:
+Create an API route at: app/api/upload-auth/route.ts (for App Router)
+
+create an API route for GET and POST requests for operations on videos at:
+api/video/route.ts
+Setup get and post requests
