@@ -65,3 +65,5 @@ Create an API route at: app/api/upload-auth/route.ts (for App Router)
 create an API route for GET and POST requests for operations on videos at:
 api/video/route.ts
 Setup get and post requests
+
+With this, the backend part is finished.
